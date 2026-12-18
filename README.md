@@ -30,7 +30,4 @@
 - LLM Practitioner Certificate, SDAIA (2023)
 - AI Analyst Certificate, IBM (2023)
 
-<h3 align="center">⚡ Stats ⚡</h3>
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ShaimaAli1&layout=compact&theme=dark" />
 </p>
