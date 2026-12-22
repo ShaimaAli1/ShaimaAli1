@@ -65,4 +65,4 @@
   <li>Machine Learning Bootcamp, SDAIA (2024)</li>
   <li>Data Scientist Learning Path, Al-Baha University (2023)</li>
 </ul>
-```
+
