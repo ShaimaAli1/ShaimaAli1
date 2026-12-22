@@ -24,10 +24,12 @@
 ### Languages and Tools:
 [![Skills](https://skillicons.dev/icons?i=py,pytorch,tensorflow,sklearn,pandas,numpy,r,git,github,postgres,supabase,powerbi)](https://skillicons.dev)
 
-### 🎓 Education & Training
-- M.Sc. in Artificial Intelligence, Al-Baha University (2024 – 2026)
-- LLM Professional Training Program, SDAIA & NVIDIA (2026)
+## 🎓 Education & Training
+
+- M.Sc. in Artificial Intelligence, Al-Baha University (2024–2026)
+- Professional Training Program in LLMs, SDAIA & NVIDIA (2026)
 - LLM Practitioner Certificate, SDAIA (2023)
+- Machine Learning Bootcamp, SDAIA (2024)
 - AI Analyst Certificate, IBM (2023)
 
 </p>
